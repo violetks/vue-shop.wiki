@@ -1,1 +1,12 @@
 * [登录&退出](https://github.com/violetks/vue-shop/wiki/登录&退出)
+* [主页布局](https://github.com/violetks/vue-shop/wiki/主页布局)
+* [用户管理模块](https://github.com/violetks/vue-shop/wiki/用户管理模块)
+* [权限管理模块](https://github.com/violetks/vue-shop/wiki/权限管理模块)
+* 商品管理模块
+  * [商品列表页](https://github.com/violetks/vue-shop/wiki/商品列表页)
+  * [添加商品页](https://github.com/violetks/vue-shop/wiki/添加商品页)
+  * [分类参数页](https://github.com/violetks/vue-shop/wiki/分类参数页)
+  * [商品分类页](https://github.com/violetks/vue-shop/wiki/商品分类页)
+* [订单管理模块](https://github.com/violetks/vue-shop/wiki/订单管理模块)
+* [数据统计模块](https://github.com/violetks/vue-shop/wiki/数据统计模块)
+* [项目优化并上线](https://github.com/violetks/vue-shop/wiki/项目优化并上线)
