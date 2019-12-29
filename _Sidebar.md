@@ -11,3 +11,4 @@
 * [数据统计模块](https://github.com/violetks/vue-shop/wiki/数据统计模块)
 * [项目优化](https://github.com/violetks/vue-shop/wiki/项目优化)
 * [项目上线](https://github.com/violetks/vue-shop/wiki/项目上线)
+* [问题记录](https://github.com/violetks/vue-shop/wiki/问题记录)
